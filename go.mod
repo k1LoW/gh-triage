@@ -1,6 +1,6 @@
 module github.com/k1LoW/gh-triage
 
-go 1.24.4
+go 1.25.0
 
 require (
 	github.com/expr-lang/expr v1.17.7
@@ -15,7 +15,7 @@ require (
 	github.com/savioxavier/termlink v1.4.3
 	github.com/shurcooL/githubv4 v0.0.0-20240727222349-48295856cce7
 	github.com/spf13/cobra v1.9.1
-	golang.org/x/sync v0.16.0
+	golang.org/x/sync v0.21.0
 )
 
 require (
@@ -31,6 +31,6 @@ require (
 	github.com/spf13/pflag v1.0.6 // indirect
 	golang.org/x/oauth2 v0.34.0 // indirect
 	golang.org/x/sys v0.32.0 // indirect
-	golang.org/x/text v0.24.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
